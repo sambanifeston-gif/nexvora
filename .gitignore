@@ -1,0 +1,16 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Environment secrets
+backend/.env
+
+# Uploads (stored on Cloudinary online)
+backend/uploads/
+
+# React build
+frontend/build/
+
+# System files
+.DS_Store
+Thumbs.db
